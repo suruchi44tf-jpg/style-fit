@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StyleFit - Discover clothing that flatters your unique body shape. Expert body shape guides, personalized outfit suggestions, and curated fashion collections.">
+    <meta name="keywords" content="body shape guide, outfit suggestions, fashion, clothing, body type, style tips">
+    <title>StyleFit — Dress for Your Shape, Shine with Confidence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Style<span class="logo-accent">Fit</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#body-guide" class="nav-link">Body Shape Guide</a></li>
+                <li><a href="#outfit-suggestions" class="nav-link">Outfit Suggestions</a></li>
+                <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-cart" id="cartBtn" aria-label="Shopping cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+            <div class="hero-shape hero-shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge animate-fade-up">✨ Your Personal Style Advisor</span>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    Dress for Your <span class="text-gradient">Shape</span>,<br>
+                    Shine with <span class="text-gradient">Confidence</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    Discover clothing that celebrates your unique body. Our expert guides help you find the perfect fit, flattering silhouettes, and styles that make you feel absolutely stunning.
+                </p>
+                <div class="hero-cta animate-fade-up delay-3">
+                    <a href="#body-guide" class="btn btn-primary">
+                        <span>Find Your Body Shape</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#new-arrivals" class="btn btn-outline">Shop Collection</a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat">
+                        <span class="stat-number" data-count="15000">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="500">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Curated Styles</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Body Shape Guides</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-up delay-2">
+                <div class="hero-image-wrapper">
+                    <img src="assets/hero_banner.png" alt="Diverse women in stylish outfits" class="hero-image">
+                    <div class="hero-image-overlay"></div>
+                </div>
+                <div class="hero-floating-card card-1">
+                    <div class="floating-icon">👗</div>
+                    <div>
+                        <span class="floating-title">Perfect Fit</span>
+                        <span class="floating-desc">Tailored for you</span>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <div class="floating-icon">⭐</div>
+                    <div>
+                        <span class="floating-title">4.9/5 Rating</span>
+                        <span class="floating-desc">2,000+ reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#body-guide" aria-label="Scroll down">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== BODY SHAPE GUIDE ===== -->
+    <section id="body-guide" class="section body-guide">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Know Your Shape</span>
+                <h2 class="section-title">Body Shape <span class="text-gradient">Guide</span></h2>
+                <p class="section-desc">Understanding your body shape is the first step to finding clothes that fit and flatter. Select your shape below to discover your perfect styles.</p>
+            </div>
+
+            <div class="body-shapes-grid">
+                <!-- Hourglass -->
+                <div class="shape-card" data-shape="hourglass" id="shape-hourglass">
+                    <div class="shape-card-inner">
+                        <div class="shape-visual">
+                            <svg viewBox="0 0 120 200" class="shape-svg">
+                                <path d="M30,20 Q30,20 60,20 Q90,20 90,20 Q85,60 75,80 Q65,100 65,100 Q65,100 75,120 Q85,140 90,180 Q90,180 60,180 Q30,180 30,180 Q35,140 45,120 Q55,100 55,100 Q55,100 45,80 Q35,60 30,20Z" fill="url(#grad-hourglass)" stroke="var(--primary)" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="grad-hourglass" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:rgba(183,110,121,0.3)"/>
+                                        <stop offset="100%" style="stop-color:rgba(183,110,121,0.1)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3 class="shape-name">Hourglass</h3>
+                        <p class="shape-desc">Your shoulders and hips are roughly the same width, with a well-defined, narrower waist. You have balanced proportions with natural curves.</p>
+                        <div class="shape-traits">
+                            <span class="trait">Balanced shoulders & hips</span>
+                            <span class="trait">Defined waist</span>
+                            <span class="trait">Natural curves</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary shape-cta" onclick="showOutfitSuggestion('hourglass')">
+                            See Best Outfits →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pear -->
+                <div class="shape-card" data-shape="pear" id="shape-pear">
+                    <div class="shape-card-inner">
+                        <div class="shape-visual">
+                            <svg viewBox="0 0 120 200" class="shape-svg">
+                                <path d="M42,20 Q42,20 60,20 Q78,20 78,20 Q78,50 75,70 Q72,90 70,100 Q68,110 80,130 Q92,150 95,180 Q95,180 60,180 Q25,180 25,180 Q28,150 40,130 Q52,110 50,100 Q48,90 45,70 Q42,50 42,20Z" fill="url(#grad-pear)" stroke="var(--primary)" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="grad-pear" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:rgba(183,110,121,0.3)"/>
+                                        <stop offset="100%" style="stop-color:rgba(183,110,121,0.1)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3 class="shape-name">Pear</h3>
+                        <p class="shape-desc">Your hips are wider than your shoulders, with a defined waist. You carry more weight in your lower body — hips, thighs, and buttocks.</p>
+                        <div class="shape-traits">
+                            <span class="trait">Wider hips</span>
+                            <span class="trait">Narrower shoulders</span>
+                            <span class="trait">Defined waist</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary shape-cta" onclick="showOutfitSuggestion('pear')">
+                            See Best Outfits →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Apple -->
+                <div class="shape-card" data-shape="apple" id="shape-apple">
+                    <div class="shape-card-inner">
+                        <div class="shape-visual">
+                            <svg viewBox="0 0 120 200" class="shape-svg">
+                                <path d="M35,20 Q35,20 60,20 Q85,20 85,20 Q90,50 92,70 Q95,90 93,100 Q91,110 85,130 Q80,150 78,180 Q78,180 60,180 Q42,180 42,180 Q40,150 35,130 Q30,110 27,100 Q25,90 28,70 Q30,50 35,20Z" fill="url(#grad-apple)" stroke="var(--primary)" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="grad-apple" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:rgba(183,110,121,0.3)"/>
+                                        <stop offset="100%" style="stop-color:rgba(183,110,121,0.1)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3 class="shape-name">Apple</h3>
+                        <p class="shape-desc">You carry more weight around your midsection, with a fuller bust and broader shoulders. Your legs are often your best feature!</p>
+                        <div class="shape-traits">
+                            <span class="trait">Broader midsection</span>
+                            <span class="trait">Fuller bust</span>
+                            <span class="trait">Slim legs</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary shape-cta" onclick="showOutfitSuggestion('apple')">
+                            See Best Outfits →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Rectangle -->
+                <div class="shape-card" data-shape="rectangle" id="shape-rectangle">
+                    <div class="shape-card-inner">
+                        <div class="shape-visual">
+                            <svg viewBox="0 0 120 200" class="shape-svg">
+                                <path d="M38,20 Q38,20 60,20 Q82,20 82,20 Q83,50 83,70 Q84,90 83,100 Q82,110 82,130 Q82,150 82,180 Q82,180 60,180 Q38,180 38,180 Q38,150 38,130 Q38,110 37,100 Q36,90 37,70 Q37,50 38,20Z" fill="url(#grad-rect)" stroke="var(--primary)" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="grad-rect" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:rgba(183,110,121,0.3)"/>
+                                        <stop offset="100%" style="stop-color:rgba(183,110,121,0.1)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3 class="shape-name">Rectangle</h3>
+                        <p class="shape-desc">Your shoulders, waist, and hips are roughly the same width, giving you a straight, athletic look. You have a naturally lean silhouette.</p>
+                        <div class="shape-traits">
+                            <span class="trait">Even proportions</span>
+                            <span class="trait">Athletic build</span>
+                            <span class="trait">Straight frame</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary shape-cta" onclick="showOutfitSuggestion('rectangle')">
+                            See Best Outfits →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Inverted Triangle -->
+                <div class="shape-card" data-shape="inverted-triangle" id="shape-inverted-triangle">
+                    <div class="shape-card-inner">
+                        <div class="shape-visual">
+                            <svg viewBox="0 0 120 200" class="shape-svg">
+                                <path d="M22,20 Q22,20 60,20 Q98,20 98,20 Q95,50 90,70 Q85,90 80,100 Q75,110 72,130 Q70,150 68,180 Q68,180 60,180 Q52,180 52,180 Q50,150 48,130 Q45,110 40,100 Q35,90 30,70 Q25,50 22,20Z" fill="url(#grad-inv)" stroke="var(--primary)" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="grad-inv" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:rgba(183,110,121,0.3)"/>
+                                        <stop offset="100%" style="stop-color:rgba(183,110,121,0.1)"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3 class="shape-name">Inverted Triangle</h3>
+                        <p class="shape-desc">Your shoulders are wider than your hips, with a fuller chest. You have a strong, athletic upper body and narrower lower body.</p>
+                        <div class="shape-traits">
+                            <span class="trait">Broad shoulders</span>
+                            <span class="trait">Narrow hips</span>
+                            <span class="trait">Athletic upper body</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary shape-cta" onclick="showOutfitSuggestion('inverted-triangle')">
+                            See Best Outfits →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== OUTFIT SUGGESTIONS ===== -->
+    <section id="outfit-suggestions" class="section outfit-suggestions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Curated For You</span>
+                <h2 class="section-title">Outfit <span class="text-gradient">Suggestions</span></h2>
+                <p class="section-desc">Select your body shape above, or explore our expert-curated outfit recommendations for every body type below.</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="outfit-tabs" id="outfitTabs">
+                <button class="outfit-tab active" data-filter="all">All Shapes</button>
+                <button class="outfit-tab" data-filter="hourglass">Hourglass</button>
+                <button class="outfit-tab" data-filter="pear">Pear</button>
+                <button class="outfit-tab" data-filter="apple">Apple</button>
+                <button class="outfit-tab" data-filter="rectangle">Rectangle</button>
+                <button class="outfit-tab" data-filter="inverted-triangle">Inverted Triangle</button>
+            </div>
+
+            <div class="outfit-grid" id="outfitGrid">
+                <!-- Hourglass Outfits -->
+                <div class="outfit-card" data-body="hourglass">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #b76e79 0%, #e8c4c8 100%);">
+                        <div class="outfit-icon">👗</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-hourglass">Hourglass</span>
+                        <h3>Wrap Dresses</h3>
+                        <p>Wrap dresses follow your natural curves beautifully, cinching at the waist and flowing over hips. They create a flattering V-neckline that elongates your frame.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Highlights your waist</span>
+                            <span class="tip">✓ Follows natural curves</span>
+                            <span class="tip">✓ V-neck elongates</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Wrap Dress', 89)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <div class="outfit-card" data-body="hourglass">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #d4a574 0%, #f0dcc8 100%);">
+                        <div class="outfit-icon">👚</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-hourglass">Hourglass</span>
+                        <h3>Fitted Blouse + Pencil Skirt</h3>
+                        <p>A fitted blouse tucked into a high-waisted pencil skirt accentuates your balanced proportions. This classic combo is perfect for work and evenings.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Shows off proportions</span>
+                            <span class="tip">✓ Classic & elegant</span>
+                            <span class="tip">✓ Versatile styling</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Fitted Blouse + Pencil Skirt', 125)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <!-- Pear Outfits -->
+                <div class="outfit-card" data-body="pear">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #7ba7bc 0%, #c5dce6 100%);">
+                        <div class="outfit-icon">✨</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-pear">Pear</span>
+                        <h3>Statement Top + A-Line Skirt</h3>
+                        <p>Draw attention upward with a detailed or bright statement top, paired with a dark A-line skirt that skims over your hips gracefully.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Balances proportions</span>
+                            <span class="tip">✓ Draws eyes upward</span>
+                            <span class="tip">✓ Skims over hips</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Statement Top + A-Line Skirt', 95)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <div class="outfit-card" data-body="pear">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #9b8ec4 0%, #d3cce3 100%);">
+                        <div class="outfit-icon">🧥</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-pear">Pear</span>
+                        <h3>Structured Blazer + Bootcut Jeans</h3>
+                        <p>A structured blazer with shoulder definition paired with bootcut jeans creates a balanced silhouette. The flared hem balances wider hips beautifully.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Adds shoulder balance</span>
+                            <span class="tip">✓ Elongates legs</span>
+                            <span class="tip">✓ Smart casual look</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Structured Blazer + Bootcut Jeans', 155)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <!-- Apple Outfits -->
+                <div class="outfit-card" data-body="apple">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #c4a882 0%, #e8dcc8 100%);">
+                        <div class="outfit-icon">👘</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-apple">Apple</span>
+                        <h3>Empire Waist Dress</h3>
+                        <p>Empire waist dresses sit just below the bust, creating a high waistline that lengthens your body. The flowing skirt drapes smoothly over the midsection.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Lengthens your torso</span>
+                            <span class="tip">✓ Flows over midsection</span>
+                            <span class="tip">✓ Shows off legs</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Empire Waist Dress', 79)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <div class="outfit-card" data-body="apple">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #87a889 0%, #c8dcc9 100%);">
+                        <div class="outfit-icon">👖</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-apple">Apple</span>
+                        <h3>Tunic Top + Slim Pants</h3>
+                        <p>A flowing tunic top paired with slim-fit pants shows off your gorgeous legs while providing comfortable coverage. Add a belt above the waist for definition.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Flatters midsection</span>
+                            <span class="tip">✓ Shows off slim legs</span>
+                            <span class="tip">✓ Comfortable & chic</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Tunic Top + Slim Pants', 110)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <!-- Rectangle Outfits -->
+                <div class="outfit-card" data-body="rectangle">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #c48282 0%, #e8c0c0 100%);">
+                        <div class="outfit-icon">💃</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-rectangle">Rectangle</span>
+                        <h3>Peplum Top + High-Waist Pants</h3>
+                        <p>A peplum top creates the illusion of curves at your waist and hips. Pair with high-waisted pants to define your waistline and add dimension.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Creates waist definition</span>
+                            <span class="tip">✓ Adds curves</span>
+                            <span class="tip">✓ Modern & flattering</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Peplum Top + High-Waist Pants', 105)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <div class="outfit-card" data-body="rectangle">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #c4b282 0%, #e8dcc0 100%);">
+                        <div class="outfit-icon">👗</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-rectangle">Rectangle</span>
+                        <h3>Fit & Flare Dress</h3>
+                        <p>The fit-and-flare silhouette is perfect for creating curves. Fitted through the bodice and flaring at the waist, it gives a feminine, sculpted shape.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Sculpts a feminine shape</span>
+                            <span class="tip">✓ Defines the waist</span>
+                            <span class="tip">✓ Fun & flirty</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Fit & Flare Dress', 85)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <!-- Inverted Triangle Outfits -->
+                <div class="outfit-card" data-body="inverted-triangle">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #82a7c4 0%, #c0d4e8 100%);">
+                        <div class="outfit-icon">🎀</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-inverted">Inverted Triangle</span>
+                        <h3>V-Neck Top + Wide-Leg Pants</h3>
+                        <p>V-neck tops visually narrow broad shoulders, while wide-leg pants add volume to your lower body, creating a beautifully balanced silhouette.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Balances proportions</span>
+                            <span class="tip">✓ Softens shoulders</span>
+                            <span class="tip">✓ Elegant & modern</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('V-Neck Top + Wide-Leg Pants', 120)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+
+                <div class="outfit-card" data-body="inverted-triangle">
+                    <div class="outfit-image" style="background: linear-gradient(135deg, #b082c4 0%, #dcc0e8 100%);">
+                        <div class="outfit-icon">✨</div>
+                    </div>
+                    <div class="outfit-info">
+                        <span class="outfit-badge badge-inverted">Inverted Triangle</span>
+                        <h3>Wrap Top + Pleated Skirt</h3>
+                        <p>A wrap-style top softens the shoulder line with a diagonal drape, while a pleated skirt adds feminine volume and movement to the lower body.</p>
+                        <div class="outfit-tips">
+                            <span class="tip">✓ Softens upper body</span>
+                            <span class="tip">✓ Adds lower volume</span>
+                            <span class="tip">✓ Feminine & flowing</span>
+                        </div>
+                        <button class="btn btn-sm btn-primary" onclick="addToWishlist('Wrap Top + Pleated Skirt', 99)">Add to Wishlist ♡</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEW ARRIVALS ===== -->
+    <section id="new-arrivals" class="section new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fresh Picks</span>
+                <h2 class="section-title">New <span class="text-gradient">Arrivals</span></h2>
+                <p class="section-desc">Discover our latest collection — carefully curated pieces designed to flatter every body type.</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" id="product-1">
+                    <div class="product-image" style="background: linear-gradient(135deg, #8B2252 0%, #CD5C5C 100%);">
+                        <div class="product-icon-large">👗</div>
+                        <span class="product-tag tag-new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Burgundy Wrap Dress', 89.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Dresses</div>
+                        <h3 class="product-name">Burgundy Wrap Dress</h3>
+                        <p class="product-fit">Best for: Hourglass, Pear</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$89.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#8B2252" title="Burgundy"></span>
+                                <span class="color-dot" style="background:#2F4F4F" title="Forest"></span>
+                                <span class="color-dot" style="background:#191970" title="Navy"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-2">
+                    <div class="product-image" style="background: linear-gradient(135deg, #D2B48C 0%, #F5DEB3 100%);">
+                        <div class="product-icon-large">🧥</div>
+                        <span class="product-tag tag-bestseller">Bestseller</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Tailored Cream Blazer', 129.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Blazers</div>
+                        <h3 class="product-name">Tailored Cream Blazer</h3>
+                        <p class="product-fit">Best for: Pear, Rectangle</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$129.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#D2B48C" title="Cream"></span>
+                                <span class="color-dot" style="background:#000" title="Black"></span>
+                                <span class="color-dot" style="background:#BC8F8F" title="Rose"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-3">
+                    <div class="product-image" style="background: linear-gradient(135deg, #DDA0DD 0%, #EED5EF 100%);">
+                        <div class="product-icon-large">👚</div>
+                        <span class="product-tag tag-new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Rose Peplum Blouse', 64.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Tops</div>
+                        <h3 class="product-name">Rose Peplum Blouse</h3>
+                        <p class="product-fit">Best for: Rectangle, Apple</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$64.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#DDA0DD" title="Rose"></span>
+                                <span class="color-dot" style="background:#FFF" title="White" class="dot-bordered"></span>
+                                <span class="color-dot" style="background:#6B8E9B" title="Sage"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-4">
+                    <div class="product-image" style="background: linear-gradient(135deg, #191970 0%, #4169E1 100%);">
+                        <div class="product-icon-large">👖</div>
+                        <span class="product-tag tag-trending">Trending</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Navy Wide-Leg Trousers', 94.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Pants</div>
+                        <h3 class="product-name">Navy Wide-Leg Trousers</h3>
+                        <p class="product-fit">Best for: Inverted Triangle, Hourglass</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$94.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#191970" title="Navy"></span>
+                                <span class="color-dot" style="background:#000" title="Black"></span>
+                                <span class="color-dot" style="background:#808000" title="Olive"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-5">
+                    <div class="product-image" style="background: linear-gradient(135deg, #6B8E9B 0%, #A8C8D8 100%);">
+                        <div class="product-icon-large">👘</div>
+                        <span class="product-tag tag-new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Sage Empire Dress', 109.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Dresses</div>
+                        <h3 class="product-name">Sage Empire Dress</h3>
+                        <p class="product-fit">Best for: Apple, Rectangle</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$109.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#6B8E9B" title="Sage"></span>
+                                <span class="color-dot" style="background:#B76E79" title="Mauve"></span>
+                                <span class="color-dot" style="background:#2F4F4F" title="Forest"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-6">
+                    <div class="product-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                        <div class="product-icon-large">✨</div>
+                        <span class="product-tag tag-bestseller">Bestseller</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" onclick="addToCart('Black Tailored Jumpsuit', 149.99)">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Jumpsuits</div>
+                        <h3 class="product-name">Black Tailored Jumpsuit</h3>
+                        <p class="product-fit">Best for: Hourglass, Rectangle</p>
+                        <div class="product-bottom">
+                            <span class="product-price">$149.99</span>
+                            <div class="product-colors">
+                                <span class="color-dot" style="background:#1a1a2e" title="Black"></span>
+                                <span class="color-dot" style="background:#800020" title="Burgundy"></span>
+                                <span class="color-dot" style="background:#2F4F4F" title="Forest"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrivals-cta">
+                <a href="#" class="btn btn-primary btn-lg" id="viewAllBtn">
+                    View All Collections
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STYLE QUIZ PROMO ===== -->
+    <section class="section promo-section">
+        <div class="promo-container">
+            <div class="promo-content">
+                <span class="promo-tag">🎯 Free Style Quiz</span>
+                <h2 class="promo-title">Not Sure About Your Body Shape?</h2>
+                <p class="promo-desc">Take our quick 2-minute quiz and get personalized outfit recommendations tailored just for you. It's free, fun, and instant!</p>
+                <button class="btn btn-primary btn-lg" id="quizBtn" onclick="openQuiz()">
+                    Take the Quiz Now
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+                </button>
+            </div>
+            <div class="promo-visual">
+                <div class="promo-card promo-card-1">
+                    <span class="promo-emoji">📏</span>
+                    <span>Measure</span>
+                </div>
+                <div class="promo-card promo-card-2">
+                    <span class="promo-emoji">🔍</span>
+                    <span>Discover</span>
+                </div>
+                <div class="promo-card promo-card-3">
+                    <span class="promo-emoji">👗</span>
+                    <span>Style</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="text-gradient">Us</span></h2>
+                <p class="section-desc">Have questions about styling, sizing, or orders? We're here to help you find your perfect look.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Fashion Avenue<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@stylefit.com<br>support@stylefit.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567<br>Mon–Sat: 9am – 8pm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="jane@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">Subject</label>
+                        <select id="contactSubject" name="subject" required>
+                            <option value="" disabled selected>Select a topic</option>
+                            <option value="styling">Styling Advice</option>
+                            <option value="sizing">Sizing Help</option>
+                            <option value="order">Order Inquiry</option>
+                            <option value="returns">Returns & Exchanges</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="message" placeholder="Tell us how we can help..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full" id="contactSubmitBtn">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>🌟 Join Our Style Community</h3>
+                <p>Get weekly style tips, exclusive deals, and early access to new arrivals. Be the first to know!</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="handleNewsletter(event)">
+                    <input type="email" placeholder="Enter your email" required id="newsletterEmail">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Style<span class="logo-accent">Fit</span></span>
+                    </a>
+                    <p>Helping you discover clothing that celebrates your unique body shape. Confidence starts with the right fit.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.67 7.9 6.44 9.34-.09-.78-.17-2 .04-2.85.19-.78 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.47 0 .9-.57 2.24-.87 3.49-.25 1.04.52 1.89 1.55 1.89 1.86 0 3.29-1.96 3.29-4.79 0-2.51-1.8-4.26-4.37-4.26-2.98 0-4.73 2.23-4.73 4.54 0 .9.35 1.87.78 2.39a.31.31 0 01.07.3c-.08.33-.26 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.53-2.13-4.07 0-3.31 2.41-6.36 6.94-6.36 3.65 0 6.48 2.6 6.48 6.07 0 3.62-2.28 6.54-5.46 6.54-1.07 0-2.07-.55-2.41-1.21l-.66 2.5c-.24.91-.88 2.06-1.31 2.75A10 10 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#body-guide">Body Shape Guide</a></li>
+                        <li><a href="#outfit-suggestions">Outfit Suggestions</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Body Shapes</h4>
+                    <ul>
+                        <li><a href="#shape-hourglass">Hourglass Guide</a></li>
+                        <li><a href="#shape-pear">Pear Guide</a></li>
+                        <li><a href="#shape-apple">Apple Guide</a></li>
+                        <li><a href="#shape-rectangle">Rectangle Guide</a></li>
+                        <li><a href="#shape-inverted-triangle">Inverted Triangle Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 StyleFit. All rights reserved. Made with ♡ for every body.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== QUIZ MODAL ===== -->
+    <div class="modal-overlay" id="quizModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeQuiz()" aria-label="Close quiz">&times;</button>
+            <div class="quiz-container" id="quizContainer">
+                <!-- Step 1 -->
+                <div class="quiz-step active" data-step="1">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 25%"></div>
+                    </div>
+                    <h3>Let's Find Your Body Shape! ✨</h3>
+                    <p class="quiz-question">How would you describe your shoulders compared to your hips?</p>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-value="equal" onclick="selectQuizOption(this)">My shoulders and hips are about equal</button>
+                        <button class="quiz-option" data-value="wider-hips" onclick="selectQuizOption(this)">My hips are wider than my shoulders</button>
+                        <button class="quiz-option" data-value="wider-shoulders" onclick="selectQuizOption(this)">My shoulders are wider than my hips</button>
+                        <button class="quiz-option" data-value="all-same" onclick="selectQuizOption(this)">Everything seems about the same width</button>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="quiz-step" data-step="2">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 50%"></div>
+                    </div>
+                    <h3>Almost there! 💫</h3>
+                    <p class="quiz-question">How would you describe your waist?</p>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-value="very-defined" onclick="selectQuizOption(this)">Very defined — noticeably smaller</button>
+                        <button class="quiz-option" data-value="somewhat-defined" onclick="selectQuizOption(this)">Somewhat defined</button>
+                        <button class="quiz-option" data-value="not-defined" onclick="selectQuizOption(this)">Not very defined — fairly straight</button>
+                        <button class="quiz-option" data-value="wider" onclick="selectQuizOption(this)">Wider than my hips</button>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="quiz-step" data-step="3">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 75%"></div>
+                    </div>
+                    <h3>One more question! 🌟</h3>
+                    <p class="quiz-question">Where do you tend to gain weight first?</p>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-value="evenly" onclick="selectQuizOption(this)">Evenly all over</button>
+                        <button class="quiz-option" data-value="lower" onclick="selectQuizOption(this)">Hips, thighs, and bottom</button>
+                        <button class="quiz-option" data-value="middle" onclick="selectQuizOption(this)">Around my midsection</button>
+                        <button class="quiz-option" data-value="upper" onclick="selectQuizOption(this)">Upper body and arms</button>
+                    </div>
+                </div>
+                <!-- Result -->
+                <div class="quiz-step" data-step="result">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" style="width: 100%"></div>
+                    </div>
+                    <div class="quiz-result" id="quizResult">
+                        <h3>🎉 Your Body Shape is:</h3>
+                        <div class="result-shape" id="resultShapeName">Hourglass</div>
+                        <p class="result-desc" id="resultShapeDesc">Loading...</p>
+                        <a href="#outfit-suggestions" class="btn btn-primary" onclick="closeQuiz()">
+                            See Your Outfit Suggestions →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
